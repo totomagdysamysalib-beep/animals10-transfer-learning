@@ -26,6 +26,12 @@ Transfer learning with a pretrained **EfficientNet-B0** in **PyTorch** to classi
 3. Replaced the classifier with `Dropout(0.2)` + `Linear(1280, 10)`
 4. Trained with Adam (lr = 0.001), CrossEntropyLoss, batch size 32
 
+## What I Learned
+
+- Applying transfer learning: freezing a pretrained model and training a new classifier head
+- Using ready-made Python modules, such as `engine.py` and `data_setup.py`, instead of rewriting the code in every notebook
+- Organizing my own code into reusable modules like them
+
 ## How to Run
 
 Open the notebook in Google Colab, enable a GPU (**Runtime > Change runtime type**), and run all cells.
